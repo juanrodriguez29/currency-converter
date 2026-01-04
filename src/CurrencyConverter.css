@@ -1,0 +1,99 @@
+/* Reset & base styles */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main container */
+.mainContainer {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+h1 {
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  margin-bottom: 24px;
+  text-align: center;
+  color: #111827;
+}
+
+/* Form layout */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Labels */
+label {
+  font-size: clamp(0.8rem, 2vw, 0.95rem);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 4px;
+  color: #374151;
+}
+
+/* Inputs & selects */
+input,
+select {
+  padding: 10px 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: all 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+}
+
+input:hover,
+select:hover {
+  border-color: #6b7280;
+  background-color: #f9fafb;
+}
+
+/* Result paragraph */
+p {
+  margin-top: 20px;
+  padding: 12px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: center;
+  font-size: clamp(1rem, 4vw, 1.2rem);
+  color: #111827;
+  transition: background 0.2s ease;
+}
+
+p span {
+  font-weight: 700;
+  color: #4f46e5; /* accent color for the converted amount */
+}
+
+/* Optional: small responsive tweaks */
+@media (max-width: 400px) {
+  .mainContainer {
+    padding: 16px;
+  }
+  
+  input,
+  select {
+    font-size: 0.95rem;
+  }
+  
+  p {
+    font-size: 1rem;
+  }
+}
+
